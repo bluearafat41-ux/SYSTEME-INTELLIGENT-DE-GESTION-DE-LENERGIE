@@ -2245,7 +2245,12 @@ def requete_invalide(error):
                'Rechargez la page puis recommencez.</p><a class="btn" href="/">Retour à l\'accueil</a></div>')
     return page_template("Requête invalide", content, "home"), 400
 
-
+import assistant_ia
+assistant_ia.installer(app, dict(
+    get_db=get_db, scalar=scalar, safe_float=safe_float, format_date=format_date,
+    json_data=json_data, fill=fill, header=header, page_template=page_template,
+    flip_js=flip_js, diagramme_html=diagramme_html, FLIP_BACKS=FLIP_BACKS,
+    MENU=MENU, PAGE_NOTES=PAGE_NOTES))
 # ============================================================
 # LANCEMENT
 # ============================================================
