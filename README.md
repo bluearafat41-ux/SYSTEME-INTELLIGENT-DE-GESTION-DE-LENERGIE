@@ -1,4 +1,4 @@
-# ⚡ Système Intelligent de Gestion de l'Électricité (SEM)
+# ⚡ Système Intelligent de Gestion de l'Energie (SEM)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
