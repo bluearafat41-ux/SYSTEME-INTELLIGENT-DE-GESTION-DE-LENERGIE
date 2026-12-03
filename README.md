@@ -8,7 +8,7 @@
 
 ## 📌 Description du projet
 
-Le **Système Intelligent de Gestion de l'ÉNERGIE (SEM)** est une application logicielle conçue pour surveiller, analyser et optimiser la consommation d'énergie électrique en temps réel. Face aux défis liés au gaspillage énergétique et à la gestion des pics de consommation, cette solution offre une plateforme complète permettant de simuler des flux électriques, de détecter automatiquement les anomalies grâce à un système d'alertes intelligentes, et de proposer des recommandations d'optimisation adaptées aux profils des utilisateurs.
+Le **Système Intelligent de Gestion de l'ENERGIE (SEM)** est une application logicielle conçue pour surveiller, analyser et optimiser la consommation d'énergie électrique en temps réel. Face aux défis liés au gaspillage énergétique et à la gestion des pics de consommation, cette solution offre une plateforme complète permettant de simuler des flux électriques, de détecter automatiquement les anomalies grâce à un système d'alertes intelligentes, et de proposer des recommandations d'optimisation adaptées aux profils des utilisateurs.
 
 ---
 
